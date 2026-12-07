@@ -1,0 +1,20 @@
+{
+ "data": [
+  {
+   "regionid": 3,
+   "dnoregion": "Electricity North West",
+   "shortname": "North West England",
+   "postcode": "M1",
+   "data": [
+    {
+     "from": "2026-12-07T19:30Z",
+     "to": "2026-12-07T20:00Z",
+     "intensity": {
+      "forecast": 47,
+      "index": "low"
+     }
+    }
+   ]
+  }
+ ]
+}
