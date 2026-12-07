@@ -1,0 +1,7 @@
+:root {
+  color-scheme: dark;
+  background: #0a0f14;
+  color: #e8eef2;
+}
+
+.page { max-width: 1040px; margin: 0 auto; padding: 28px 20px 64px; }
